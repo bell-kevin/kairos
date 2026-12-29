@@ -2,9 +2,7 @@
 
 # kairos
 
-https://idealtime.org
-
-Also on GitHub Pages: https://bell-kevin.github.io/kairos/
+https://bell-kevin.github.io/kairos/
 
 *Find the opportune hour.*
 
